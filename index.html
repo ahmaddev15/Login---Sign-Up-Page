@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login & Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Inter:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="cursor-glow" id="cursor"></div>
+
+    <main class="scene">
+        <div class="liquid-container" id="morph-box">
+            
+            <div class="auth-content active" id="login-content">
+                <span class="step-no">Welcome</span>
+                <h1>LOGIN</h1>
+                <div class="input-set">
+                    <input type="email" placeholder="Email" required>
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <button class="liquid-btn" onclick="processAuth()">Submit</button>
+                <div class="nav-links">
+                    <button class="text-btn" onclick="switchState('signup')">Sign-up</button>
+                </div>
+            </div>
+
+            <div class="auth-content" id="signup-content">
+                <span class="step-no">Welcome</span>
+                <h1>NEW_User</h1>
+                <div class="input-set">
+                    <input type="text" placeholder="Name">
+                    <input type="email" placeholder="Email">
+                    <input type="password" placeholder="Password">
+                </div>
+                <button class="liquid-btn" onclick="processAuth()">Create</button>
+                <div class="nav-links">
+                    <button class="text-btn" onclick="switchState('login')">Return to login</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
